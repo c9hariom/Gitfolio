@@ -1,6 +1,10 @@
 # C9Hariom Futuristic Portfolio
 
-Static, dependency-free portfolio designed for GitHub Pages.
+Live site: <https://c9hariom.com>
+
+Static, dependency-free portfolio (plain HTML/CSS/JS, no build step) designed for GitHub Pages.
+
+**Run locally:** open `index.html`, or run `python -m http.server` in this folder.
 
 ## Visual update
 
@@ -22,6 +26,7 @@ The hero portrait uses the supplied enhanced studio image at `assets/hariom-ai-l
 - `styles.css` — futuristic responsive visual system + animations
 - `script.js` — particles, reveal animations and interaction
 - `CNAME` — custom domain
+- `assets/` — images and icons; `robots.txt`, `sitemap.xml`, `site.webmanifest` — SEO/PWA metadata
 
 ## Deploy to GitHub Pages
 
