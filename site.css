@@ -28,11 +28,21 @@ img{max-width:100%;display:block}
 .hero .display{max-width:20ch;margin-inline:auto}
 .hero__lede{max-width:60ch;margin:20px auto 0;color:var(--tx-2)}
 .hero__actions{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:28px}
-.hero .light{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
+/* The one load moment: words rise, then the lights come on one by one and stay still. */
 .hero > :not(.light){animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
 .hero > .display{animation-delay:.06s}.hero > .hero__lede{animation-delay:.12s}.hero > .hero__actions{animation-delay:.18s}.hero > .proof{animation-delay:.24s}
+.hero .light{animation:kindle .7s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(.45s + var(--i,0) * 110ms)}
 @keyframes rise{from{opacity:0;transform:translateY(12px)}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero > *,.hero .light{animation:none}}
+@keyframes kindle{0%{opacity:0;scale:0}55%{opacity:1;scale:1.7}}
+
+/* Lit marker: a small light comes on under the section you're reading. */
+.top__nav a,.tab{position:relative}
+.top__nav a::after,.tabbar .tab::after{content:"";position:absolute;left:50%;width:5px;height:5px;border-radius:50%;background:var(--glow);box-shadow:0 0 8px 1px color-mix(in srgb,var(--glow) 55%,transparent);translate:-50% 0;scale:0;opacity:0;transition:scale .3s cubic-bezier(.2,.7,.2,1),opacity .3s}
+.top__nav a::after{bottom:1px}
+.tabbar .tab::after{top:0}
+.top__nav a[aria-current]::after,.tabbar .tab[aria-current]::after{scale:1;opacity:1}
+.follow__btn .ui-icon{width:16px;height:16px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero > *,.hero .light{animation:none}.top__nav a::after,.tabbar .tab::after{transition:none}}
 
 /* Sections */
 .block{padding-block:clamp(40px,6vw,72px)}
