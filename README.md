@@ -8,6 +8,8 @@ Hariom Singh's portfolio: one static page built with [Lantern](https://github.co
 - `site.css`: page layout, made only from Lantern tokens
 - `lantern/`: Lantern 0.6.0 (`tokens.css`, `components.css`, Figtree and Marcellus fonts). To update, copy the same files from a newer `@c9hariom/lantern`.
 - `assets/`: portrait and company marks as WebP; JPEG portrait, icons and `og-card.jpg` for sharing and search
+- `brand/`: HTML sources for the share card and icons (see `brand/README.md`)
+- `404.html`, `robots.txt`, `sitemap.xml`, `llms.txt`, `.well-known/security.txt`: search, AI tools and security contact
 - `CNAME`: custom domain for GitHub Pages
 
 Light and dark themes follow the system until the visitor picks one; the choice is kept in localStorage.

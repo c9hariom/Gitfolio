@@ -1,0 +1,45 @@
+<!doctype html>
+<!-- Source for assets/og-card.jpg (1200x630). Render: see brand/README.md -->
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../lantern/tokens.css">
+<style>
+  html,body{margin:0;width:1200px;height:630px;overflow:hidden;background:var(--bg);font-family:var(--font-text);color:var(--tx)}
+  .card{position:relative;width:1200px;height:630px;display:grid;grid-template-columns:1fr 400px;gap:40px;padding:64px 72px;box-sizing:border-box}
+  .brand{font:700 30px/1 var(--font-text);letter-spacing:-.03em}
+  .brand b{color:var(--brand)}
+  .eyebrow{display:inline-flex;align-items:center;gap:10px;margin-top:60px;padding:9px 18px;border-radius:999px;background:var(--card);box-shadow:inset 0 0 0 1.5px var(--line);font-size:21px;font-weight:500;color:var(--tx-2)}
+  .eyebrow i{width:9px;height:9px;border-radius:50%;background:var(--glow);box-shadow:0 0 0 4px var(--glow-soft)}
+  h1{margin:26px 0 0;font:700 86px/1 var(--font-text);letter-spacing:-.045em}
+  h2{margin:12px 0 0;font:700 46px/1.08 var(--font-text);letter-spacing:-.035em;color:var(--brand)}
+  p{margin:26px 0 0;font-size:24px;line-height:1.45;color:var(--tx-2);max-width:30ch}
+  .url{position:absolute;left:72px;bottom:56px;font-size:21px;font-weight:600;color:var(--tx-3)}
+  .art{position:relative;align-self:end;height:540px}
+  .sun{position:absolute;right:-10px;top:-6px;width:210px;height:210px;border-radius:50%;background:color-mix(in srgb,var(--glow) 34%,var(--card))}
+  .arch{position:absolute;inset:60px 0 -64px 20px;border-radius:200px 200px 0 0;background:color-mix(in srgb,var(--brand) 16%,var(--card))}
+  .photo{position:absolute;inset:96px 36px -64px 56px;border-radius:170px 170px 0 0;overflow:hidden;box-shadow:0 0 0 3px var(--tx)}
+  .photo img{width:100%;height:100%;object-fit:cover;object-position:50% 8%}
+  .dot{position:absolute;border-radius:50%;background:var(--glow);box-shadow:0 0 0 5px color-mix(in srgb,var(--glow) 18%,transparent),0 0 16px 3px color-mix(in srgb,var(--glow) 40%,transparent)}
+</style>
+</head>
+<body>
+  <div class="card">
+    <div>
+      <div class="brand">c<b>9</b>hariom</div>
+      <div class="eyebrow"><i></i>AI Lab, The Economist Group</div>
+      <h1>Hariom Singh</h1>
+      <h2>Full Stack AI &amp; Cyber<br>Security Engineer</h2>
+      <p>Agentic AI, real-time voice, cloud and security, built for real people.</p>
+    </div>
+    <div class="art">
+      <div class="sun"></div>
+      <div class="arch"></div>
+      <div class="photo"><img src="../assets/hariom-ai-lab-portrait.jpg" alt=""></div>
+      <span class="dot" style="left:-6px;top:120px;width:10px;height:10px"></span>
+      <span class="dot" style="right:8px;top:250px;width:7px;height:7px"></span>
+    </div>
+    <div class="url">c9hariom.com</div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,25 @@
+# Hariom Singh (C9Hariom)
+
+> Full Stack AI and Cyber Security Engineer at the AI Lab, The Economist Group (since August 2026). Builds AI products, agentic systems, real-time voice experiences, cloud architecture and secure platforms.
+
+## Experience
+- The Economist Group, AI Lab: Full Stack AI Engineer (Aug 2026 – now). AI features, full-stack product engineering, voice and model experiments, evaluation.
+- PwC: Senior Associate, AI & Security (May 2025 – Aug 2026). Agentic AI, RAG/CAG, real-time voice, React/Next.js, AWS/Azure, enterprise AI, cyber security.
+- HCLTech, for Nokia: Senior Software Engineer (Jan 2021 – Apr 2025). Security platforms, agentic alerting, ELK/SIEM, automation, vulnerability management.
+
+## Open source
+- [Lantern](https://github.com/c9hariom/lantern): creator. A calm design system in plain CSS with light and dark themes. Demo: https://c9hariom.github.io/lantern/
+- [Omalauncher](https://github.com/SimonSchubert/omalauncher): contributor. An agentic Android launcher.
+
+## Recognition
+- PwC Distinctive Performer, three times
+- Nokia Certificate of Recognition
+- HCLTech 2Good Award
+
+## Links
+- [Portfolio](https://c9hariom.com/)
+- [Blog](https://blog.c9hariom.com/)
+- [LinkedIn](https://www.linkedin.com/in/c9hariom/)
+- [GitHub](https://github.com/c9hariom)
+- [X](https://x.com/c9hariom)
+- Email: c9hariom@gmail.com
