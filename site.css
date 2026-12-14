@@ -46,7 +46,28 @@ img{max-width:100%;display:block}
 
 /* Sections */
 .block{padding-block:clamp(40px,6vw,72px)}
-.block__head{display:grid;gap:8px;margin-bottom:24px}
+.block__head{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;column-gap:16px;row-gap:6px;margin-bottom:24px}
+.block__head > :not(.mark){grid-column:2}
+
+/* Section marks: small line drawings in the lantern's style, one per section, tinted with its hue */
+.mark{grid-row:1 / span 2;width:56px;height:56px;overflow:visible}
+.mark *{fill:none;stroke:var(--tx);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.mark .mk-tint{fill:color-mix(in srgb,var(--accent) 24%,var(--card))}
+.mark .mk-fill{fill:var(--card)}
+.mark .mk-dot{fill:var(--accent);stroke:none}
+.mark .mk-spark{stroke:var(--glow);stroke-width:2.4}
+.mark .mk-star{fill:var(--glow);stroke-width:1.6}
+@media (max-width:560px){.mark{width:44px;height:44px}.block__head{column-gap:12px}}
+
+/* Draw-in: as a drawing scrolls into view its lines draw once, then its colours fill in.
+   Only with .motion (set in <head> when the visitor allows motion); without it, drawings are simply there. */
+.motion .draw:not(.is-ready){visibility:hidden}
+.motion .draw .d-stroke{stroke-dasharray:1 2;stroke-dashoffset:1;transition:stroke-dashoffset .9s cubic-bezier(.2,.7,.2,1) var(--d,0ms)}
+.motion .draw .d-fill{fill-opacity:0;transition:fill-opacity .6s ease calc(var(--d,0ms) + 250ms)}
+.motion .draw.is-drawn .d-stroke{stroke-dashoffset:0}
+.motion .draw.is-drawn .d-fill{fill-opacity:1}
+.motion .spot :is(.spot__glow,.spot__flame,.spot__core){transform-box:fill-box;transform-origin:50% 100%;transition:scale .7s cubic-bezier(.2,.7,.2,1) 1.2s,fill-opacity .6s ease 1.2s}
+.motion .spot:not(.is-drawn) :is(.spot__glow,.spot__flame,.spot__core){scale:0}
 .block__head .block-title{margin:0;font-size:clamp(26px,3vw,34px);color:var(--tx)}
 .block .sechead{margin-top:40px}
 .kicker{color:var(--accent,var(--brand-2))}
@@ -207,7 +228,8 @@ img{max-width:100%;display:block}
 }
 @media (max-width:860px){
   .now{grid-template-columns:minmax(0,1fr)}
-  .now__photo{max-width:320px}
+  .now__photo{max-width:none}
+  .now__photo img{aspect-ratio:4/3;max-height:440px;object-position:50% 16%}
   .now__body{padding:4px}
   .cards3,.projects,.toolbox{grid-template-columns:minmax(0,1fr)}
   .project--lead{grid-row:auto}
@@ -220,8 +242,19 @@ img{max-width:100%;display:block}
   .foot__grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .foot__about{grid-column:1 / -1}
 }
-@media (max-width:420px){
-  .topics{grid-template-columns:minmax(0,1fr)}
-  .topics .topic{min-height:0}
-  .topics .topic__name{margin-top:14px}
+/* Tablets: photo beside the words, so neither is cramped nor stretched */
+@media (min-width:561px) and (max-width:860px){
+  .now{grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:20px}
+  .now__photo img{aspect-ratio:4/5;max-height:none;object-position:50% 20%}
+  .now__photo{align-self:start}
+  .steps--4{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+/* Phones: Systems stays two-up and compact instead of eight tall cards */
+@media (max-width:560px){
+  .topics{gap:8px}
+  .topics .topic{min-height:0;padding:14px;gap:2px;border-radius:var(--r-md)}
+  .topics .topic__icon{width:36px;height:36px}
+  .topics .topic__icon .ui-icon{width:19px;height:19px}
+  .topics .topic__name{margin-top:12px;font-size:16.5px}
+  .topics .topic__line{font-size:13.5px;line-height:1.4}
 }

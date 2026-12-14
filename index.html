@@ -11,6 +11,7 @@
       try { t = localStorage.getItem('theme'); } catch (e) {}
       if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
       document.documentElement.dataset.theme = t;
+      if (matchMedia('(prefers-reduced-motion: no-preference)').matches) document.documentElement.classList.add('motion');
     })();
   </script>
   <meta name="description" content="Hariom Singh (C9Hariom) — Full Stack AI & Cyber Security Engineer at The Economist Group AI Lab. Agentic AI, RAG, real-time voice, cloud, SIEM and AppSec.">
@@ -162,6 +163,7 @@
     <!-- 01 Now -->
     <section id="work" class="block wrap" aria-labelledby="h-now">
       <div class="block__head">
+        <svg class="mark draw" viewBox="0 0 48 48" style="--accent:var(--brand)" aria-hidden="true" focusable="false"><rect class="mk-fill" x="7" y="9" width="30" height="31" rx="4"/><path d="M13 17h18M13 23h9M13 29h9M13 34h18"/><rect class="mk-tint" x="25" y="22" width="7" height="8" rx="1.5"/><path class="mk-spark" d="M42 5v7M38.5 8.5h7"/></svg>
         <p class="kicker">Where I am now</p>
         <h2 id="h-now" class="block-title">Building AI experiences for journalism.</h2>
       </div>
@@ -211,6 +213,7 @@
     <!-- 02 Systems -->
     <section id="systems" class="block wrap" aria-labelledby="h-systems">
       <div class="block__head">
+        <svg class="mark draw" viewBox="0 0 48 48" style="--accent:var(--hue-indigo)" aria-hidden="true" focusable="false"><path d="M17 13h14M14.6 18.6l7 13M33.4 18.6l-7 13"/><circle class="mk-tint" cx="12" cy="14" r="5"/><circle class="mk-tint" cx="36" cy="14" r="5"/><circle class="mk-fill" cx="24" cy="36" r="6"/><circle class="mk-dot" cx="24" cy="36" r="2"/></svg>
         <p class="kicker" style="--accent:var(--hue-indigo)">From model to product</p>
         <h2 id="h-systems" class="block-title">Systems I build</h2>
       </div>
@@ -250,6 +253,7 @@
     <!-- 03 Security -->
     <section id="security" class="block wrap" aria-labelledby="h-security" style="--accent:var(--hue-teal);--soft:var(--hue-teal-soft)">
       <div class="block__head">
+        <svg class="mark draw" viewBox="0 0 48 48" style="--accent:var(--hue-teal)" aria-hidden="true" focusable="false"><path class="mk-tint" d="M24 5l15 5.5v10.5c0 10-6.4 17-15 20-8.6-3-15-10-15-20V10.5z"/><circle class="mk-fill" cx="24" cy="21" r="4"/><path d="M24 25v6"/></svg>
         <p class="kicker">Detect · harden · defend</p>
         <h2 id="h-security" class="block-title">Security engineering</h2>
       </div>
@@ -283,6 +287,7 @@
     <!-- 04 Selected engineering -->
     <section class="block wrap" aria-labelledby="h-shipped">
       <div class="block__head">
+        <svg class="mark draw" viewBox="0 0 48 48" style="--accent:var(--brand)" aria-hidden="true" focusable="false"><path class="mk-tint" d="M8 18h32v20a3 3 0 0 1-3 3H11a3 3 0 0 1-3-3z"/><path class="mk-fill" d="M8 18l5-8h22l5 8z"/><path d="M24 10v14M19 30h10"/><path class="mk-spark" d="M43 5v6M40 8h6"/></svg>
         <p class="kicker">Things I have shipped</p>
         <h2 id="h-shipped" class="block-title">Selected engineering</h2>
       </div>
@@ -313,6 +318,7 @@
     <!-- Open source -->
     <section id="open-source" class="block wrap" aria-labelledby="h-oss">
       <div class="block__head">
+        <svg class="mark draw" viewBox="0 0 48 48" style="--accent:var(--hue-teal)" aria-hidden="true" focusable="false"><path d="M15 14v19M33 22c0 8-18 5-18 12"/><circle class="mk-tint" cx="15" cy="10" r="4.5"/><circle class="mk-fill" cx="15" cy="38" r="4.5"/><circle class="mk-tint" cx="33" cy="18" r="4.5"/></svg>
         <p class="kicker" style="--accent:var(--hue-teal)">Built in the open</p>
         <h2 id="h-oss" class="block-title">Open source</h2>
       </div>
@@ -353,6 +359,7 @@
     <!-- 05 Recognition -->
     <section id="recognition" class="block wrap" aria-labelledby="h-awards">
       <div class="block__head">
+        <svg class="mark draw" viewBox="0 0 48 48" style="--accent:var(--hue-ochre)" aria-hidden="true" focusable="false"><path class="mk-tint" d="M17 5l6 14M31 5l-6 14"/><circle class="mk-fill" cx="24" cy="30" r="11"/><path class="mk-star" d="M24 24.5l1.8 3.6 4 .6-2.9 2.8.7 4-3.6-1.9-3.6 1.9.7-4-2.9-2.8 4-.6z"/></svg>
         <p class="kicker" style="--accent:var(--hue-ochre)">Signals over titles</p>
         <h2 id="h-awards" class="block-title">Recognition</h2>
       </div>
@@ -375,6 +382,7 @@
     <!-- 06 Toolbox -->
     <section class="block wrap" aria-labelledby="h-tools">
       <div class="block__head">
+        <svg class="mark draw" viewBox="0 0 48 48" style="--accent:var(--hue-indigo)" aria-hidden="true" focusable="false"><path d="M18 17v-3.5a2.5 2.5 0 0 1 2.5-2.5h7a2.5 2.5 0 0 1 2.5 2.5V17"/><rect class="mk-tint" x="6" y="17" width="36" height="22" rx="4"/><path d="M6 27h36"/><rect class="mk-fill" x="20.5" y="23.5" width="7" height="7" rx="1.5"/></svg>
         <p class="kicker" style="--accent:var(--hue-indigo)">What I like to build with</p>
         <h2 id="h-tools" class="block-title">My toolbox</h2>
       </div>
@@ -389,7 +397,7 @@
     <!-- Contact -->
     <section class="block wrap" aria-labelledby="h-contact">
       <div class="contact">
-        <svg class="spot" viewBox="0 0 320 300" aria-hidden="true" focusable="false">
+        <svg class="spot draw" viewBox="0 0 320 300" aria-hidden="true" focusable="false">
           <circle class="spot__sun" cx="216" cy="98" r="64"/>
           <path class="spot__arch" d="M84 284V164a76 76 0 0 1 152 0v120z"/>
           <circle class="spot__halo" cx="104" cy="72" r="10"/><circle class="spot__dot" cx="104" cy="72" r="4.5"/>
@@ -483,6 +491,26 @@
       }, { rootMargin: '-45% 0px -50% 0px' });
       sections.forEach(s => io.observe(s));
       addEventListener('scroll', () => { if (scrollY < 200) mark(''); }, { passive: true });
+
+      // Drawings draw themselves once as they come into view.
+      const draws = document.querySelectorAll('.draw');
+      if (root.classList.contains('motion')) {
+        draws.forEach(svg => {
+          svg.querySelectorAll('path, rect, circle').forEach((el, i) => {
+            const cs = getComputedStyle(el);
+            el.style.setProperty('--d', Math.min(i * 45, 700) + 'ms');
+            if (cs.stroke !== 'none') { el.setAttribute('pathLength', '1'); el.classList.add('d-stroke'); }
+            if (cs.fill !== 'none') el.classList.add('d-fill');
+          });
+          svg.classList.add('is-ready');
+        });
+        if ('IntersectionObserver' in window) {
+          const drawIo = new IntersectionObserver(entries => entries.forEach(e => {
+            if (e.isIntersecting) { e.target.classList.add('is-drawn'); drawIo.unobserve(e.target); }
+          }), { threshold: 0.5 });
+          draws.forEach(d => drawIo.observe(d));
+        } else draws.forEach(d => d.classList.add('is-drawn'));
+      }
     })();
   </script>
 
