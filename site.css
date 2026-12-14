@@ -229,7 +229,7 @@ img{max-width:100%;display:block}
 @media (max-width:860px){
   .now{grid-template-columns:minmax(0,1fr)}
   .now__photo{max-width:none}
-  .now__photo img{aspect-ratio:4/3;max-height:440px;object-position:50% 16%}
+  .now__photo img{aspect-ratio:1/1;max-height:none;object-position:50% 12%}
   .now__body{padding:4px}
   .cards3,.projects,.toolbox{grid-template-columns:minmax(0,1fr)}
   .project--lead{grid-row:auto}

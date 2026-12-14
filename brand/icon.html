@@ -1,0 +1,27 @@
+<!doctype html>
+<!-- Source for the favicon and app icons. ?size=512&pad=0 (any) or ?size=512&pad=1 (maskable safe zone) -->
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../lantern/tokens.css">
+<style>
+  html,body{margin:0;background:transparent;overflow:hidden}
+  .i{display:grid;place-items:center;width:var(--s);height:var(--s);background:var(--bg);border-radius:calc(var(--s) * var(--r));box-sizing:border-box;position:relative}
+  .w{font:700 calc(var(--s) * var(--f))/1 var(--font-text);letter-spacing:-.05em;color:var(--tx);transform:translateY(-2%)}
+  .w b{color:var(--brand)}
+  .l{position:absolute;width:calc(var(--s) * .07);height:calc(var(--s) * .07);border-radius:50%;background:var(--glow);right:calc(var(--s) * var(--lr));top:calc(var(--s) * var(--lt));box-shadow:0 0 0 calc(var(--s) * .025) color-mix(in srgb,var(--glow) 22%,transparent)}
+</style>
+</head>
+<body>
+  <div class="i" id="i"><span class="w">c<b>9</b></span><span class="l"></span></div>
+  <script>
+    const q = new URLSearchParams(location.search), s = +(q.get('size') || 512), pad = q.get('pad') === '1', tiny = s <= 48;
+    const i = document.getElementById('i');
+    i.style.setProperty('--s', s + 'px');
+    i.style.setProperty('--r', pad ? '0' : (tiny ? '.18' : '.22'));
+    i.style.setProperty('--f', pad ? '.4' : (tiny ? '.68' : '.56'));
+    i.style.setProperty('--lr', pad ? '.27' : (tiny ? '.08' : '.15'));
+    i.style.setProperty('--lt', pad ? '.27' : (tiny ? '.1' : '.17'));
+  </script>
+</body>
+</html>

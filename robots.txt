@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /brand/
 
 Sitemap: https://c9hariom.com/sitemap.xml
