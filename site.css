@@ -164,13 +164,37 @@ img{max-width:100%;display:block}
 .toolbox .chip{cursor:default;white-space:normal}
 .chip.is-key{background:var(--soft);color:var(--accent);font-weight:600}
 
-/* Contact: the one inverse card */
-.contact{position:relative;display:grid;justify-items:center;gap:16px;padding:clamp(36px,6vw,64px) 20px;border-radius:var(--r-lg);background:var(--ink-inverse);color:var(--on-inverse);text-align:center}
-.contact .display-small{margin:0;font-size:clamp(30px,4.4vw,48px);color:var(--on-inverse)}
+/* Contact: a warm card with the page's one illustration, a lit lantern drawn from tokens (follows the theme) */
+.contact{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:center;gap:clamp(20px,4vw,48px);padding:clamp(28px,5vw,56px);border-radius:var(--r-lg);background:linear-gradient(160deg,var(--glow-soft),var(--card) 62%);box-shadow:inset 0 0 0 1px var(--line)}
+.contact__words{display:grid;justify-items:start;gap:16px}
+.contact .display-small{margin:0;font-size:clamp(30px,4.2vw,46px);color:var(--tx)}
 .contact .display-small span{display:block;color:var(--brand)}
-.contact > p{margin:0;color:color-mix(in srgb,var(--on-inverse) 78%,transparent);font-size:17px}
-.contact .btn{margin-top:6px}
-.contact .follow{margin-top:8px}
+.contact__words > p{margin:0;color:var(--tx-2);font-size:17px}
+.contact .btn{margin-top:4px}
+.contact .follow{margin-top:6px}
+.spot{order:2;width:100%;max-width:380px;justify-self:center;height:auto;overflow:visible}
+.spot__ink path,.spot__ink rect,.spot__ink circle{stroke:var(--tx);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.spot__sun{fill:color-mix(in srgb,var(--glow) 34%,var(--card))}
+.spot__arch{fill:color-mix(in srgb,var(--brand) 16%,var(--card))}
+.spot__halo{fill:var(--glow-soft)}
+.spot .spot__dot{fill:var(--glow);stroke:none}
+.spot .spot__paper{fill:var(--card)}
+.spot .spot__mark{stroke:var(--glow);stroke-width:3}
+.spot .spot__leaf{fill:color-mix(in srgb,var(--hue-teal) 30%,var(--card))}
+.spot .spot__flower{fill:color-mix(in srgb,var(--hue-rust) 45%,var(--card))}
+.spot .spot__book--a{fill:color-mix(in srgb,var(--hue-indigo) 30%,var(--card))}
+.spot .spot__book--b{fill:color-mix(in srgb,var(--hue-oxblood) 22%,var(--card))}
+.spot .spot__metal{fill:var(--brand)}
+.spot .spot__glass{fill:var(--glow-soft)}
+.spot .spot__glow{fill:var(--glow);opacity:.28;stroke:none}
+.spot .spot__flame{fill:var(--glow)}
+.spot .spot__core{fill:var(--brand);stroke:none}
+@media (max-width:760px){
+  .contact{grid-template-columns:minmax(0,1fr);text-align:center}
+  .contact__words{justify-items:center}
+  .contact .follow__list{justify-content:center}
+  .spot{order:0;max-width:240px}
+}
 
 /* Footer */
 .foot__grid{grid-template-columns:minmax(0,2fr) repeat(2,minmax(0,1fr))}
