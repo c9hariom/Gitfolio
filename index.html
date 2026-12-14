@@ -1,16 +1,25 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Hariom Singh | Full Stack AI & Cyber Security Engineer</title>
+  <script>
+    // Pick the theme before paint: the saved choice, else the system's.
+    (() => {
+      let t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.dataset.theme = t;
+    })();
+  </script>
   <meta name="description" content="Hariom Singh (C9Hariom) — Full Stack AI & Cyber Security Engineer at The Economist Group AI Lab. Agentic AI, RAG, real-time voice, cloud, SIEM and AppSec.">
   <meta name="author" content="Hariom Singh">
-  <meta name="keywords" content="Hariom Singh, C9Hariom, Full Stack AI Engineer, Cyber Security Engineer, AI Engineer, The Economist Group AI Lab, Agentic AI, LangGraph, RAG, Real-time voice AI, FastAPI, React, Next.js, AWS, Azure, SIEM, ELK, Vulnerability Management, AppSec, LLM Security, Prompt Injection">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <link rel="canonical" href="https://c9hariom.com/">
-  <meta name="theme-color" content="#070b12">
-  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#faf7f2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#16120f" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
   <meta name="format-detection" content="telephone=no">
 
   <!-- Icons / PWA -->
@@ -19,7 +28,7 @@
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Open Graph (LinkedIn, WhatsApp, Slack, Facebook, Discord) -->
+  <!-- Open Graph -->
   <meta property="og:type" content="profile">
   <meta property="og:site_name" content="C9Hariom">
   <meta property="og:locale" content="en_GB">
@@ -27,7 +36,6 @@
   <meta property="og:title" content="Hariom Singh — Full Stack AI & Cyber Security Engineer">
   <meta property="og:description" content="AI Lab engineer at The Economist Group. Agentic AI, RAG, real-time voice, full-stack product engineering, cloud architecture and cyber security (SIEM, AppSec, LLM security).">
   <meta property="og:image" content="https://c9hariom.com/assets/og-card.jpg">
-  <meta property="og:image:secure_url" content="https://c9hariom.com/assets/og-card.jpg">
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -36,19 +44,21 @@
   <meta property="profile:last_name" content="Singh">
   <meta property="profile:username" content="c9hariom">
 
-  <!-- Twitter / X -->
+  <!-- X -->
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@c9hariom">
+  <meta name="twitter:creator" content="@c9hariom">
   <meta name="twitter:title" content="Hariom Singh — Full Stack AI & Cyber Security Engineer">
   <meta name="twitter:description" content="Agentic AI, real-time voice, full-stack and cloud engineering, plus SIEM, AppSec and LLM security. The Economist Group AI Lab.">
   <meta name="twitter:image" content="https://c9hariom.com/assets/og-card.jpg">
   <meta name="twitter:image:alt" content="Hariom Singh — Full Stack AI & Cyber Security Engineer">
 
-  <!-- Identity links -->
   <link rel="me" href="https://www.linkedin.com/in/c9hariom/">
   <link rel="me" href="https://github.com/c9hariom">
   <link rel="me" href="https://blog.c9hariom.com/">
+  <link rel="me" href="https://x.com/c9hariom">
+  <link rel="me" href="https://www.instagram.com/c9hariom/">
 
-  <!-- Structured data -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -67,13 +77,12 @@
         "@id": "https://c9hariom.com/#profilepage",
         "url": "https://c9hariom.com/",
         "name": "Hariom Singh | Full Stack AI & Cyber Security Engineer",
-        "description": "Hariom Singh (C9Hariom) — Full Stack AI & Cyber Security Engineer at The Economist Group AI Lab. Agentic AI, RAG, real-time voice, cloud, SIEM and AppSec.",
         "inLanguage": "en",
         "isPartOf": { "@id": "https://c9hariom.com/#website" },
         "about": { "@id": "https://c9hariom.com/#person" },
         "mainEntity": { "@id": "https://c9hariom.com/#person" },
         "primaryImageOfPage": { "@type": "ImageObject", "url": "https://c9hariom.com/assets/og-card.jpg", "width": 1200, "height": 630 },
-        "dateModified": "2026-10-05"
+        "dateModified": "2026-12-14"
       },
       {
         "@type": "Person",
@@ -83,13 +92,7 @@
         "familyName": "Singh",
         "alternateName": "C9Hariom",
         "url": "https://c9hariom.com/",
-        "image": {
-          "@type": "ImageObject",
-          "url": "https://c9hariom.com/assets/hariom-ai-lab-portrait.png",
-          "width": 744,
-          "height": 1034,
-          "caption": "Hariom Singh"
-        },
+        "image": { "@type": "ImageObject", "url": "https://c9hariom.com/assets/hariom-ai-lab-portrait.png", "width": 744, "height": 1034, "caption": "Hariom Singh" },
         "email": "mailto:c9hariom@gmail.com",
         "jobTitle": "Full Stack AI & Cyber Security Engineer",
         "description": "Full Stack AI and Cyber Security Engineer building AI-powered products, agentic systems, real-time voice experiences, scalable cloud architectures and secure platforms.",
@@ -99,11 +102,6 @@
           "url": "https://www.economistgroup.com/",
           "department": { "@type": "Organization", "name": "AI Lab" }
         },
-        "hasOccupation": {
-          "@type": "Occupation",
-          "name": "Full Stack AI & Cyber Security Engineer",
-          "skills": "Agentic AI, LangGraph, RAG, real-time voice AI, Python, FastAPI, React, Next.js, TypeScript, AWS, Azure, serverless, SIEM, ELK, threat detection, vulnerability management, AppSec, OWASP, IAM, LLM guardrails"
-        },
         "knowsAbout": [
           "Artificial Intelligence", "Agentic AI", "Large Language Models", "Retrieval-Augmented Generation",
           "Real-time Voice AI", "AI Evaluation", "Full Stack Development", "Python", "FastAPI",
@@ -111,647 +109,322 @@
           "Cyber Security", "SIEM", "Threat Detection", "Vulnerability Management",
           "Application Security", "OWASP", "Cloud Security", "Identity and Access Management", "LLM Security"
         ],
-        "award": [
-          "PwC Distinctive Performer (3 times)",
-          "Nokia Certificate of Recognition",
-          "HCLTech 2Good Award"
-        ],
-        "sameAs": [
-          "https://www.linkedin.com/in/c9hariom/",
-          "https://github.com/c9hariom",
-          "https://blog.c9hariom.com/"
-        ]
+        "award": ["PwC Distinctive Performer (3 times)", "Nokia Certificate of Recognition", "HCLTech 2Good Award"],
+        "sameAs": ["https://www.linkedin.com/in/c9hariom/", "https://github.com/c9hariom", "https://x.com/c9hariom", "https://www.instagram.com/c9hariom/", "https://blog.c9hariom.com/"]
       }
     ]
   }
   </script>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-  <noscript><style>.boot{display:none}.reveal{opacity:1;transform:none;filter:none}</style></noscript>
+  <link rel="preload" href="lantern/fonts/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="lantern/tokens.css">
+  <link rel="stylesheet" href="lantern/components.css">
+  <link rel="stylesheet" href="site.css">
 </head>
 <body>
-  <div class="boot" id="boot" aria-hidden="true">
-    <div class="boot-inner">
-      <div class="boot-logo">C9</div>
-      <pre class="boot-log" id="boot-log"></pre>
-      <div class="boot-bar"><i></i></div>
-      <small class="boot-skip">CLICK OR PRESS ANY KEY TO SKIP</small>
-    </div>
-  </div>
-  <div class="scroll-progress" aria-hidden="true"><i></i></div>
-  <div class="noise"></div>
-  <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
-  <div class="grid"></div>
-  <div class="scanlines" aria-hidden="true"></div>
-  <div class="cursor-glow"></div>
-  <div class="cursor-reticle" aria-hidden="true"><i></i></div>
-  <canvas id="particles" aria-hidden="true"></canvas>
-  <div class="hud-frame" aria-hidden="true">
-    <span class="hud-c tl"></span><span class="hud-c tr"></span><span class="hud-c bl"></span><span class="hud-c br"></span>
-    <span class="hud-readout left" id="hud-coords">X:0000 Y:0000</span>
-    <span class="hud-readout right"><b class="hud-dot"></b> SECURE CHANNEL · TLS 1.3</span>
-  </div>
+  <a class="skip" href="#main">Skip to content</a>
 
-  <header class="nav">
-    <a class="brand" href="#top" aria-label="Hariom home">
-      <span class="brand-mark">C9</span>
-      <span>C9HARIOM<span class="muted">.COM</span></span>
-    </a>
-
-    <button class="mobile-menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav">
-      <span></span>
-      <span></span>
-      <span></span>
-    </button>
-
-    <div class="nav-menu" id="mobile-nav">
-      <nav aria-label="Primary">
+  <header class="top" id="top">
+    <div class="top__in wrap">
+      <a class="brand" href="#top" aria-label="C9Hariom, back to top"><span>c<b>9</b>hariom</span></a>
+      <nav class="top__nav" aria-label="Primary">
         <a href="#work">Work</a>
         <a href="#systems">Systems</a>
         <a href="#security">Security</a>
-        <a href="#awards">Recognition</a>
+        <a href="#recognition">Recognition</a>
       </nav>
-      <a class="nav-pill" href="mailto:c9hariom@gmail.com">Let's build <span>↗</span></a>
+      <div class="themetoggle" role="group" aria-label="Theme">
+        <button type="button" data-t="light" aria-pressed="true" aria-label="Light"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+        <button type="button" data-t="dark" aria-pressed="false" aria-label="Dark"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button>
+      </div>
+      <a class="btn btn--primary btn--sm top__cta" href="mailto:c9hariom@gmail.com"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg> Email me</a>
     </div>
   </header>
 
-  <style>
-    /* Mobile navigation */
-    .mobile-menu-toggle {
-      display: none;
-      width: 35px;
-      height: 35px;
-      padding: 9px;
-      border: 1px solid rgba(255,255,255,.16);
-      background: rgb(91 233 191);
-      cursor: pointer;
-      align-items: center;
-      justify-content: center;
-      flex-direction: column;
-      gap: 5px;
-      z-index: 1001;
-      -webkit-tap-highlight-color: transparent;
-    }
-
-    .mobile-menu-toggle span {
-      display: block;
-      width: 20px;
-      height: 2px;
-      border-radius: 2px;
-      background: currentColor;
-      transition: transform .22s ease, opacity .22s ease;
-    }
-
-    .nav-menu {
-      display: flex;
-      align-items: center;
-      gap: 28px;
-    }
-
-    @media (max-width: 760px) {
-      .nav {
-        position: relative;
-        z-index: 1000;
-      }
-
-      .mobile-menu-toggle {
-        display: flex;
-        flex-shrink: 0;
-      }
-
-      .nav-menu {
-        position: absolute;
-        top: calc(100% + 10px);
-        right: 0;
-        width: min(280px, calc(100vw - 32px));
-        padding: 14px;
-        display: flex;
-        flex-direction: column;
-        align-items: stretch;
-        gap: 10px;
-        background: rgba(7, 11, 18, .96);
-        border: 1px solid rgba(255,255,255,.13);
-        border-radius: 14px;
-        box-shadow: 0 18px 50px rgba(0,0,0,.38);
-        backdrop-filter: blur(18px);
-        -webkit-backdrop-filter: blur(18px);
-        opacity: 0;
-        visibility: hidden;
-        transform: translateY(-8px) scale(.98);
-        transform-origin: top right;
-        transition: opacity .2s ease, transform .2s ease, visibility .2s ease;
-      }
-
-      .nav-menu.is-open {
-        opacity: 1;
-        visibility: visible;
-        transform: translateY(0) scale(1);
-      }
-
-      .nav-menu nav {
-        display: flex;
-        flex-direction: column;
-        gap: 2px;
-      }
-
-      .nav-menu nav a {
-        display: flex;
-        align-items: center;
-        min-height: 44px;
-        padding: 0 12px;
-        border-radius: 9px;
-      }
-
-      .nav-menu nav a:hover,
-      .nav-menu nav a:focus-visible {
-        background: rgba(255,255,255,.06);
-      }
-
-      .nav-menu .nav-pill {
-        width: 100%;
-        justify-content: center;
-        margin-top: 4px;
-        box-sizing: border-box;
-      }
-
-      .mobile-menu-toggle.is-open span:nth-child(1) {
-        transform: translateY(7px) rotate(45deg);
-      }
-
-      .mobile-menu-toggle.is-open span:nth-child(2) {
-        opacity: 0;
-      }
-
-      .mobile-menu-toggle.is-open span:nth-child(3) {
-        transform: translateY(-7px) rotate(-45deg);
-      }
-    }
-  </style>
-
-  <main id="top">
-    <section class="hero section">
-      <div class="hero-copy reveal">
-        <div class="eyebrow"><span class="pulse"></span> THE ECONOMIST GROUP · AI LAB · FULL STACK AI & SECURITY ENGINEER</div>
-        <h1><span class="sr-only">Hariom Singh — Full Stack AI &amp; Cyber Security Engineer. </span>Engineering<br><span>AI & Security for a more</span><br><em class="glitch" data-text="informed world." data-decrypt>informed world.</em></h1>
-        <div class="hero-terminal" aria-hidden="true"><span class="prompt">hariom@c9:~$</span> <span id="typed"></span><span class="caret"></span></div>
-        <p class="hero-lede">
-          I build AI-powered products, agentic systems and full-stack experiences
-          that turn complex information into useful, human interfaces — from
-          journalism and research to real-time voice and enterprise AI and Security.
-        </p>
-        <div class="hero-actions">
-          <a class="button primary magnetic" href="#work">Explore my work <span>↓</span></a>
-          <a class="button ghost magnetic" href="https://blog.c9hariom.com/" target="_blank" rel="noreferrer">Read my blog <span>↗</span></a>
-        </div>
-        <div class="hero-proof">
-          <span><b data-count="5">5</b><b>+</b> years engineering</span>
-          <span><b data-count="3">3</b><b>×</b> PwC Distinctive Performer</span>
-          <span><b>AI</b> · Cloud · Full Stack · Security</span>
-        </div>
+  <main id="main">
+    <!-- Hero: words only, as Lantern asks -->
+    <section class="hero wrap">
+      <i class="light" style="--i:0;--x:10%;--y:28%"></i><i class="light" style="--i:1;--x:20%;--y:72%;--sz:7px"></i><i class="light" style="--i:2;--x:86%;--y:22%"></i><i class="light" style="--i:3;--x:91%;--y:62%;--sz:4px"></i><i class="light" style="--i:4;--x:72%;--y:88%"></i><i class="light" style="--i:5;--x:32%;--y:12%;--sz:4px"></i>
+      <span class="eyebrow"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"/><path d="M20 2v4"/><path d="M22 4h-4"/><circle cx="4" cy="20" r="2"/></svg> Hariom Singh · AI Lab, The Economist Group</span>
+      <h1 class="display">AI and security,<span>for a more informed world.</span></h1>
+      <p class="lede hero__lede">I build AI products, agentic systems and full-stack experiences that turn complex information into clear, human interfaces: journalism and research, real-time voice, and enterprise AI that stays secure.</p>
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="#work">See my work</a>
+        <a class="btn btn--ghost" href="https://blog.c9hariom.com/" target="_blank" rel="noopener">Read my blog</a>
       </div>
-
-      <div class="hero-visual reveal" aria-label="Hariom Singh">
-        <div class="holo-grid"></div>
-        <div class="portrait-ring ring-one"></div>
-        <div class="portrait-ring ring-two"></div>
-        <div class="portrait-ring ring-three"></div>
-        <svg class="hud-ring" viewBox="0 0 400 400" aria-hidden="true">
-          <circle cx="200" cy="200" r="190" class="hud-ticks"/>
-          <circle cx="200" cy="200" r="172" class="hud-arc a1"/>
-          <circle cx="200" cy="200" r="158" class="hud-arc a2"/>
-        </svg>
-        <div class="portrait-frame" data-tilt>
-          <div class="scanline"></div>
-          <div class="portrait-mesh"></div>
-          <div class="portrait-id">ID · VERIFIED <span>●</span></div>
-          <img src="assets/hariom-ai-lab-portrait.png" alt="Portrait of Hariom Singh, Full Stack AI and Cyber Security Engineer" width="744" height="1034" fetchpriority="high" decoding="async">
-          <div class="portrait-corner tl"></div><div class="portrait-corner tr"></div>
-          <div class="portrait-corner bl"></div><div class="portrait-corner br"></div>
-        </div>
-
-        <div class="floating-card ai-lab-card">
-          <div class="brand-icon economist-icon"><img src="assets/economist.png" alt="The Economist" width="400" height="400" decoding="async"></div>
-          <div class="ai-lab-copy"><small>NOW BUILDING AT</small><b>The Economist Group</b><span>AI Lab · Full Stack AI & Security Engineer · Aug 2026</span></div>
-        </div>
-
-        <div class="floating-card signal-card">
-          <span class="signal-dot"></span><div><small>SYSTEM STATUS</small><b>BUILDING · EVALUATING · SHIPPING</b></div>
-        </div>
-
-        <div class="floating-card stack-card">
-          <small>ACTIVE LAYERS</small>
-          <div><span>AI</span><span>INFRA</span><span>SECURITY</span></div>
-        </div>
-
-        <div class="floating-card shield-card">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>
-          <div><small>THREAT POSTURE</small><b>ZERO TRUST · ARMED</b></div>
-        </div>
-      </div>
+      <ul class="proof">
+        <li><strong>5+</strong> years engineering</li>
+        <li><strong>3×</strong> PwC Distinctive Performer</li>
+        <li>AI · Cloud · Full stack · Security</li>
+      </ul>
     </section>
 
-    <section class="ticker">
-      <div class="ticker-track">
-        <span>AGENTIC AI</span><i>✦</i><span>RAG / CAG</span><i>✦</i><span>REAL-TIME VOICE</span><i>✦</i>
-        <span>REACT / NEXT.JS</span><i>✦</i><span>PYTHON / FASTAPI</span><i>✦</i><span>AWS / AZURE</span><i>✦</i>
-        <span>SERVERLESS ARCHITECTURE</span><i>✦</i><span>AI EVALUATION</span><i>✦</i>
-        <span>SIEM / DETECTION</span><i>✦</i><span>VULNERABILITY MANAGEMENT</span><i>✦</i><span>LLM SECURITY</span><i>✦</i>
-        <span>AGENTIC AI</span><i>✦</i><span>RAG / CAG</span><i>✦</i><span>REAL-TIME VOICE</span><i>✦</i>
-        <span>REACT / NEXT.JS</span><i>✦</i><span>PYTHON / FASTAPI</span><i>✦</i><span>AWS / AZURE</span><i>✦</i>
-        <span>SERVERLESS ARCHITECTURE</span><i>✦</i><span>AI EVALUATION</span><i>✦</i>
-        <span>SIEM / DETECTION</span><i>✦</i><span>VULNERABILITY MANAGEMENT</span><i>✦</i><span>LLM SECURITY</span><i>✦</i>
+    <!-- 01 Now -->
+    <section id="work" class="block wrap" aria-labelledby="h-now">
+      <div class="block__head">
+        <p class="kicker">Where I am now</p>
+        <h2 id="h-now" class="block-title">Building AI experiences for journalism.</h2>
       </div>
+
+      <div class="now">
+        <figure class="now__photo">
+          <img src="assets/hariom-ai-lab-portrait.webp" alt="Portrait of Hariom Singh" width="560" height="778" decoding="async">
+        </figure>
+        <div class="now__body">
+          <div class="now__org">
+            <span class="logo"><img src="assets/economist.webp" alt="" width="128" height="128" decoding="async"></span>
+            <div><strong>The Economist Group</strong><span>AI Lab · Full Stack AI &amp; Security Engineer · since August 2026</span></div>
+          </div>
+          <p class="now__text">I work across the stack on AI features and experiments that connect The Economist's journalism and research with new interfaces, including conversational, voice and interactive experiences.</p>
+          <div class="chips" aria-label="Focus">
+            <span class="chip">AI products</span><span class="chip">Full stack</span><span class="chip">Voice</span><span class="chip">Experiments</span><span class="chip">Evaluation</span><span class="chip">Cyber security</span>
+          </div>
+          <ol class="steps steps--4">
+            <li><span>1</span><strong>Understand</strong>Editorial intent</li>
+            <li><span>2</span><strong>Design</strong>AI and interface</li>
+            <li><span>3</span><strong>Engineer</strong>Reliable systems</li>
+            <li><span>4</span><strong>Evaluate</strong>Quality and usefulness</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="sechead"><h3>Experience</h3></div>
+      <ol class="roles">
+        <li class="role">
+          <span class="logo"><img src="assets/economist.webp" alt="" width="128" height="128" loading="lazy" decoding="async"></span>
+          <div class="role__main"><h3>The Economist Group</h3><p>Full Stack AI Engineer · AI Lab</p><small>AI features · full-stack product engineering · voice and model experiments · evaluation</small></div>
+          <span class="role__when">Aug 2026 – now</span>
+        </li>
+        <li class="role">
+          <span class="logo"><img src="assets/pwc.webp" alt="" width="160" height="122" loading="lazy" decoding="async"></span>
+          <div class="role__main"><h3>PwC</h3><p>Senior Associate · AI &amp; Security</p><small>Agentic AI · RAG/CAG · real-time voice · React/Next.js · AWS/Azure · enterprise AI · cyber security</small></div>
+          <span class="role__when">May 2025 – Aug 2026</span>
+        </li>
+        <li class="role">
+          <span class="logo"><img src="assets/hcltech.webp" alt="" width="128" height="128" loading="lazy" decoding="async"></span>
+          <div class="role__main"><h3>HCLTech</h3><p>Senior Software Engineer · for Nokia</p><small>Nokia security platforms · agentic alerting · ELK/SIEM · automation · vulnerability management</small></div>
+          <span class="role__when">Jan 2021 – Apr 2025</span>
+        </li>
+      </ol>
     </section>
 
-    <section class="brand-strip">
-      <div class="brand-strip-inner">
-        <div class="brand-strip-heading">
-          <span class="section-no">WORK / CONTEXT</span>
-          <div>
-            <h3>Selected professional experience</h3>
-            <p>Companies and project contexts represented below.</p>
-          </div>
-        </div>
-        <div class="brand-strip-track">
-          <div class="brand-logo-card">
-            <div class="brand-logo-mark economist-mark"><img src="assets/economist.png" alt="The Economist" width="400" height="400" loading="lazy" decoding="async"></div>
-            <div><strong>The Economist Group</strong><span>AI Lab · Full Stack AI & Security Engineer · Aug 2026</span></div>
-          </div>
-          <div class="brand-logo-card">
-            <div class="brand-logo-mark pwc-mark"><img src="assets/pwc.png" alt="PwC" width="512" height="389" loading="lazy" decoding="async"></div>
-            <div><strong>PwC</strong><span>Senior Associate · AI & Security</span></div>
-          </div>
-          <div class="brand-logo-card">
-            <div class="brand-logo-mark nokia-mark"><img src="assets/nokia.png" alt="Nokia" width="1200" height="628" loading="lazy" decoding="async"></div>
-            <div><strong>Nokia</strong><span>Security · Automation</span></div>
-          </div>
-          <div class="brand-logo-card">
-            <div class="brand-logo-mark hcl-mark"><img src="assets/hcltech.png" alt="HCLTech" width="400" height="400" loading="lazy" decoding="async"></div>
-            <div><strong>HCLTech</strong><span>Engineering · Security</span></div>
-          </div>
-          <div class="brand-logo-card">
-            <div class="brand-logo-mark lilly-mark"><img src="assets/lilly.png" alt="Eli Lilly" width="1024" height="1024" loading="lazy" decoding="async"></div>
-            <div><strong>Eli Lilly</strong><span>Medical AI · Voice</span></div>
-          </div>
-        </div>
-        <p class="brand-note">Company marks are shown only to identify professional or project context. They do not imply endorsement or ownership.</p>
+    <!-- 02 Systems -->
+    <section id="systems" class="block wrap" aria-labelledby="h-systems">
+      <div class="block__head">
+        <p class="kicker" style="--accent:var(--hue-indigo)">From model to product</p>
+        <h2 id="h-systems" class="block-title">Systems I build</h2>
       </div>
+
+      <div class="topics">
+        <div class="topic" style="--accent:var(--hue-indigo);--soft:var(--hue-indigo-soft)"><span class="topic__icon"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2M20 14h2M15 13v2M9 13v2"/></svg></span><span class="topic__name">Agentic</span><span class="topic__line">LangGraph · tools · MCP</span></div>
+        <div class="topic" style="--accent:var(--hue-teal);--soft:var(--hue-teal-soft)"><span class="topic__icon"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg></span><span class="topic__name">Knowledge</span><span class="topic__line">RAG · CAG · vector search</span></div>
+        <div class="topic" style="--accent:var(--hue-rust);--soft:var(--hue-rust-soft)"><span class="topic__icon"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19v3"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><rect x="9" y="2" width="6" height="13" rx="3"/></svg></span><span class="topic__name">Real-time</span><span class="topic__line">WebSockets · voice · streaming</span></div>
+        <div class="topic" style="--accent:var(--hue-oxblood);--soft:var(--hue-oxblood-soft)"><span class="topic__icon"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18M9 21V9"/></svg></span><span class="topic__name">Frontend</span><span class="topic__line">React · Next.js · TypeScript</span></div>
+        <div class="topic" style="--accent:var(--hue-ochre);--soft:var(--hue-ochre-soft)"><span class="topic__icon"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="8" x="2" y="2" rx="2"/><rect width="20" height="8" x="2" y="14" rx="2"/><path d="M6 6h.01M6 18h.01"/></svg></span><span class="topic__name">Backend</span><span class="topic__line">Python · FastAPI · APIs</span></div>
+        <div class="topic" style="--accent:var(--hue-indigo);--soft:var(--hue-indigo-soft)"><span class="topic__icon"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg></span><span class="topic__name">Cloud</span><span class="topic__line">AWS · Azure · CI/CD</span></div>
+        <div class="topic" style="--accent:var(--hue-teal);--soft:var(--hue-teal-soft)"><span class="topic__icon"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></svg></span><span class="topic__name">Serverless</span><span class="topic__line">Event-driven · managed services</span></div>
+        <div class="topic" style="--accent:var(--hue-rust);--soft:var(--hue-rust-soft)"><span class="topic__icon"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="m19 9-5 5-4-4-3 3"/></svg></span><span class="topic__name">Evaluation</span><span class="topic__line">Quality · latency · cost</span></div>
+      </div>
+
+      <div class="cards3">
+        <article class="card">
+          <h3 class="card-title">Intelligent orchestration</h3>
+          <p>Multi-step agents, routing, tool use, structured outputs and grounded retrieval, designed as systems rather than isolated prompts.</p>
+          <code class="flow">agent → retrieve → reason → tool → verify → respond</code>
+        </article>
+        <article class="card">
+          <h3 class="card-title">Real-time AI</h3>
+          <p>Streaming interfaces and voice systems where latency is part of the product: WebSockets, full-duplex interaction and incremental responses.</p>
+          <code class="flow">audio → STT → LLM → TTS → stream</code>
+        </article>
+        <article class="card">
+          <h3 class="card-title">Cloud architecture</h3>
+          <p>AWS and Azure across deployment, containers, managed services, CI/CD and serverless, event-driven design.</p>
+          <code class="flow">event → function → service → data → observe</code>
+        </article>
+      </div>
+
+      <p class="quote approach"><strong>My approach.</strong> Keep the model layer replaceable, the product layer human, the data layer grounded, the infrastructure elastic, and security built in from the first commit.</p>
     </section>
 
-    <section id="work" class="section">
-      <div class="section-head reveal">
-        <div><span class="section-no">01</span><h2 data-decrypt>Where I am now</h2></div>
-        <span class="section-kicker">THE ECONOMIST GROUP / AI LAB</span>
+    <!-- 03 Security -->
+    <section id="security" class="block wrap" aria-labelledby="h-security" style="--accent:var(--hue-teal);--soft:var(--hue-teal-soft)">
+      <div class="block__head">
+        <p class="kicker">Detect · harden · defend</p>
+        <h2 id="h-security" class="block-title">Security engineering</h2>
       </div>
 
-      <div class="current-card reveal">
-        <div class="current-left">
-          <div class="status-chip"><span class="pulse"></span> CURRENT ROLE</div>
-          <h3>Building AI experiences<br>for <span>journalism.</span></h3>
-          <p>
-            At The Economist Group — AI Lab, I work across the stack on AI features and
-            experiments that connect The Economist's journalism and research with new
-            interfaces — including conversational, voice and interactive experiences.
-          </p>
-          <div class="role-tags">
-            <span>AI Products</span><span>Full Stack</span><span>Voice</span><span>Experiments</span><span>Evaluation</span><span>Cyber Security</span>
-          </div>
-          <div class="confidential-note">Selected work is described at a high level to respect client and employer confidentiality.</div>
-        </div>
-        <div class="current-right">
-          <div class="signal"><span>01</span><b>Understand</b><small>Editorial intent</small></div>
-          <div class="signal"><span>02</span><b>Design</b><small>AI + interface</small></div>
-          <div class="signal"><span>03</span><b>Engineer</b><small>Reliable systems</small></div>
-          <div class="signal"><span>04</span><b>Evaluate</b><small>Quality + usefulness</small></div>
-        </div>
+      <div class="cards3">
+        <article class="card card--hue">
+          <span class="card__icon"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2"/></svg></span>
+          <h3 class="card-title">SOC, SIEM and detection</h3>
+          <p>ELK-based SIEM pipelines for Nokia security platforms: log ingestion and normalisation, correlation rules and agentic alerting that cut noise and route real incidents to the right people.</p>
+          <code class="flow">logs → parse → enrich → correlate → alert → triage</code>
+        </article>
+        <article class="card card--hue">
+          <span class="card__icon"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></span>
+          <h3 class="card-title">Vulnerability management and AppSec</h3>
+          <p>Scanning, risk-based prioritisation and remediation tracking across platform estates, plus secure-by-default engineering: OWASP Top 10, code and dependency scanning in CI/CD, hardened APIs.</p>
+          <code class="flow">scan → score → prioritise → patch → verify</code>
+        </article>
+        <article class="card card--hue">
+          <span class="card__icon"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></span>
+          <h3 class="card-title">Cloud and AI security</h3>
+          <p>Least-privilege IAM, AWS and Azure hardening, secrets hygiene, and for LLM systems: prompt-injection defence, guardrails, grounded outputs and safe, auditable tool use.</p>
+          <code class="flow">input → sanitise → guard → model → validate → log</code>
+        </article>
       </div>
 
-      <div class="timeline reveal">
-        <article>
-          <div class="timeline-meta">08.08.2026 — NOW</div>
-          <h3>The Economist Group</h3>
-          <p>Full Stack AI Engineer · AI Lab</p>
-          <small>AI features · full-stack product engineering · voice/model experiments · evaluation</small>
-        </article>
-        <article>
-          <div class="timeline-meta">05.2025 — 08.2026</div>
-          <h3>PwC</h3>
-          <p>Senior Associate</p>
-          <small>Agentic AI · RAG/CAG · real-time voice · React/Next.js · AWS/Azure · enterprise AI · Cyber Security</small>
-        </article>
-        <article>
-          <div class="timeline-meta">01.2021 — 04.2025</div>
-          <h3>HCLTech</h3>
-          <p>Senior Software Engineer</p>
-          <small>Nokia security platforms · agentic alerting · ELK/SIEM · automation · vulnerability management</small>
-        </article>
-      </div>
+      <ol class="principles" aria-label="Principles">
+        <li><span>1</span>Zero trust</li><li><span>2</span>Defence in depth</li><li><span>3</span>Least privilege</li><li><span>4</span>Secure by design</li><li><span>5</span>Observe everything</li>
+      </ol>
     </section>
 
-    <section id="systems" class="section">
-      <div class="section-head reveal">
-        <div><span class="section-no">02</span><h2 data-decrypt>Systems I build</h2></div>
-        <span class="section-kicker">FROM MODEL TO PRODUCT</span>
+    <!-- 04 Selected engineering -->
+    <section class="block wrap" aria-labelledby="h-shipped">
+      <div class="block__head">
+        <p class="kicker">Things I have shipped</p>
+        <h2 id="h-shipped" class="block-title">Selected engineering</h2>
       </div>
 
-      <div class="system-map reveal" data-links=".map-center" data-nodes=".map-node">
-        <div class="map-center">
-          <div class="map-core">HARIOM<br><span>AI · SECURITY ENG</span></div>
-        </div>
-        <div class="map-node n1"><b>AGENTIC</b><small>LangGraph · tools · MCP</small></div>
-        <div class="map-node n2"><b>KNOWLEDGE</b><small>RAG · CAG · vector search</small></div>
-        <div class="map-node n3"><b>REAL-TIME</b><small>WebSockets · voice · streaming</small></div>
-        <div class="map-node n4"><b>FRONTEND</b><small>React · Next.js · TypeScript</small></div>
-        <div class="map-node n5"><b>BACKEND</b><small>Python · FastAPI · APIs</small></div>
-        <div class="map-node n6"><b>CLOUD</b><small>AWS · Azure · CI/CD</small></div>
-        <div class="map-node n7"><b>SERVERLESS</b><small>event-driven · managed services</small></div>
-        <div class="map-node n8"><b>EVALUATION</b><small>quality · latency · cost</small></div>
-      </div>
-
-      <div class="architecture-grid reveal">
-        <article class="arch-card" data-tilt>
-          <span class="card-index">A / 01</span>
-          <h3>Intelligent orchestration</h3>
-          <p>Multi-step agents, routing, tool use, structured outputs and grounded retrieval — designed as systems rather than isolated prompts.</p>
-          <div class="code-line">agent → retrieve → reason → tool → verify → respond</div>
-        </article>
-        <article class="arch-card" data-tilt>
-          <span class="card-index">A / 02</span>
-          <h3>Real-time AI</h3>
-          <p>Streaming interfaces and voice systems where latency is part of the product. WebSockets, full-duplex interaction and incremental response delivery.</p>
-          <div class="code-line">audio → STT → LLM → TTS → stream</div>
-        </article>
-        <article class="arch-card" data-tilt>
-          <span class="card-index">A / 03</span>
-          <h3>Cloud architecture</h3>
-          <p>AWS and Azure experience across deployment, containers, managed services, CI/CD and serverless/event-driven architecture.</p>
-          <div class="code-line">event → function → service → data → observe</div>
-        </article>
-      </div>
-    </section>
-
-    <section id="security" class="section security-section">
-      <div class="section-head reveal">
-        <div><span class="section-no">03</span><h2 data-decrypt>Security engineering</h2></div>
-        <span class="section-kicker">DETECT · HARDEN · DEFEND</span>
-      </div>
-
-      <div class="sec-console reveal">
-        <div class="radar" aria-hidden="true">
-          <div class="radar-sweep"></div>
-          <div class="radar-ring r1"></div><div class="radar-ring r2"></div><div class="radar-ring r3"></div>
-          <div class="radar-cross"></div>
-          <span class="blip b1"></span><span class="blip b2"></span><span class="blip b3"></span><span class="blip b4"></span>
-          <div class="radar-core">
-            <svg viewBox="0 0 24 24"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Z"/><rect x="9" y="10.5" width="6" height="5" rx="1"/><path d="M10 10.5V9a2 2 0 0 1 4 0v1.5"/></svg>
-          </div>
-        </div>
-
-        <div class="threat-term">
-          <div class="term-head">
-            <span class="dots"><i></i><i></i><i></i></span>
-            <span>soc-console — detection pipeline</span>
-            <span class="term-live"><b></b> LIVE</span>
-          </div>
-          <pre class="term-body" id="threat-feed" aria-label="Illustrative security event stream"></pre>
-          <div class="term-foot">Illustrative stream · no real customer data</div>
-        </div>
-      </div>
-
-      <div class="sec-grid">
-        <article class="sec-card reveal" data-tilt>
-          <div class="sec-icon">
-            <svg viewBox="0 0 24 24"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg>
-          </div>
-          <span class="card-index">S / 01</span>
-          <h3>SOC, SIEM &amp; detection</h3>
-          <p>ELK-based SIEM pipelines for Nokia security platforms — log ingestion and normalisation, correlation rules and agentic alerting that cut noise and route real incidents to the right responders.</p>
-          <div class="sec-tags"><span>ELK / SIEM</span><span>Threat detection</span><span>Alert triage</span><span>Automation</span></div>
-          <div class="code-line">logs → parse → enrich → correlate → alert → triage</div>
-        </article>
-        <article class="sec-card reveal" data-tilt>
-          <div class="sec-icon">
-            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/><path d="M11 8v3l2 2"/></svg>
-          </div>
-          <span class="card-index">S / 02</span>
-          <h3>Vulnerability management &amp; AppSec</h3>
-          <p>Scanning, risk-based prioritisation and remediation tracking across platform estates, plus secure-by-default engineering: OWASP Top 10, dependency and code scanning in CI/CD, and hardened APIs.</p>
-          <div class="sec-tags"><span>Vuln mgmt</span><span>OWASP</span><span>Secure SDLC</span><span>SAST / SCA</span></div>
-          <div class="code-line">scan → score → prioritise → patch → verify</div>
-        </article>
-        <article class="sec-card reveal" data-tilt>
-          <div class="sec-icon">
-            <svg viewBox="0 0 24 24"><path d="M7 18a4 4 0 0 1-.6-8A6 6 0 0 1 18 9a4.5 4.5 0 0 1-.5 9Z"/><rect x="10" y="12" width="4" height="3.5" rx=".6"/><path d="M10.8 12v-1a1.2 1.2 0 0 1 2.4 0v1"/></svg>
-          </div>
-          <span class="card-index">S / 03</span>
-          <h3>Cloud &amp; AI security</h3>
-          <p>Least-privilege IAM, AWS/Azure hardening and secrets hygiene — and for LLM systems: prompt-injection defence, guardrails, grounded outputs and safe, auditable tool use for agents.</p>
-          <div class="sec-tags"><span>IAM</span><span>AWS / Azure</span><span>Guardrails</span><span>Prompt injection</span></div>
-          <div class="code-line">input → sanitise → guard → model → validate → log</div>
-        </article>
-      </div>
-
-      <div class="sec-principles reveal">
-        <span><b>01</b> Zero trust</span>
-        <span><b>02</b> Defence in depth</span>
-        <span><b>03</b> Least privilege</span>
-        <span><b>04</b> Secure by design</span>
-        <span><b>05</b> Observe everything</span>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="section-head reveal">
-        <div><span class="section-no">04</span><h2 data-decrypt>Selected engineering</h2></div>
-        <span class="section-kicker">THINGS I HAVE SHIPPED</span>
-      </div>
-
-      <div class="medical-callout reveal">
-        <div class="medical-logo"><img src="assets/lilly.png" alt="Eli Lilly" width="1024" height="1024" loading="lazy" decoding="async"></div>
-        <div><span>FEATURED AI EXPERIENCE</span><h3>Real-time Medical AI Representative</h3><p>Voice + chat, grounded knowledge, agentic actions, low-latency streaming and safety-aware escalation — built as a full product experience rather than a demo.</p></div>
-        <div class="medical-pulse"><i></i><i></i><i></i></div>
-      </div>
       <div class="projects">
-        <article class="project reveal">
-          <div class="project-number">01</div>
-          <div class="project-body">
-            <div class="project-top"><span class="project-company"><img src="assets/lilly.png" alt="" width="1024" height="1024" loading="lazy" decoding="async"> ELI LILLY · ENTERPRISE AI</span><span>REAL-TIME / VOICE</span></div>
-            <h3>Isabella · Medical AI Representative</h3>
-            <p>Built real-time voice + chat capabilities for an enterprise medical AI representative for Eli Lilly, combining grounded medical knowledge, agentic workflows, streaming and secure escalation paths.</p>
-            <div class="project-stack">Eli Lilly · OpenAI Realtime · Python · FastAPI · React · WebSockets · RAG</div>
-          </div>
-          <div class="project-arrow">↗</div>
+        <article class="project project--lead">
+          <div class="project__top"><span class="logo logo--sm"><img src="assets/lilly.webp" alt="" width="128" height="128" loading="lazy" decoding="async"></span><span>Eli Lilly · Enterprise AI</span><span class="project__tag">Real-time voice</span></div>
+          <h3>Isabella, a medical AI representative</h3>
+          <p>Real-time voice and chat for an enterprise medical AI representative: grounded medical knowledge, agentic workflows, low-latency streaming and safety-aware escalation, built as a full product rather than a demo.</p>
+          <p class="project__stack">OpenAI Realtime · Python · FastAPI · React · WebSockets · RAG</p>
         </article>
-        <article class="project reveal">
-          <div class="project-number">02</div>
-          <div class="project-body">
-            <div class="project-top"><span class="project-company">SUPPLY CHAIN AI</span><span>RAG / ANALYTICS</span></div>
-            <h3>SAM · Supply Chain Risk AI</h3>
-            <p>Built enterprise AI experiences for supply-chain risk analysis, combining grounded retrieval, conversational UX, real-time streaming and analytics for a enterprise/Planalytics context.</p>
-            <div class="project-stack">Planalytics · RAG · React/Next.js · Power BI · Cloud</div>
-          </div>
-          <div class="project-arrow">↗</div>
+        <article class="project">
+          <div class="project__top"><span>Supply chain AI</span><span class="project__tag">RAG · analytics</span></div>
+          <h3>SAM, supply chain risk AI</h3>
+          <p>Enterprise AI for supply-chain risk analysis, combining grounded retrieval, conversational UX, real-time streaming and analytics.</p>
+          <p class="project__stack">Planalytics · RAG · React/Next.js · Power BI · Cloud</p>
         </article>
-        <article class="project reveal">
-          <div class="project-number">03</div>
-          <div class="project-body">
-            <div class="project-top"><span class="project-company"><span class="mini-logo">P</span> PLANALYTICS / DATA AI</span><span>ANALYTICS</span></div>
-            <h3>Weather-driven demand intelligence</h3>
-            <p>End-to-end analytics experience translating meteorological and sales data into interactive insights and AI-assisted decision support.</p>
-            <div class="project-stack">React · Next.js · AI · Power BI · APIs · Cloud</div>
-          </div>
-          <div class="project-arrow">↗</div>
+        <article class="project">
+          <div class="project__top"><span>Planalytics · Data AI</span><span class="project__tag">Analytics</span></div>
+          <h3>Weather-driven demand intelligence</h3>
+          <p>An end-to-end analytics experience that turns weather and sales data into interactive insight and AI-assisted decisions.</p>
+          <p class="project__stack">React · Next.js · AI · Power BI · APIs · Cloud</p>
+        </article>
+      </div>
+      <p class="note">Selected work is described at a high level to respect client and employer confidentiality.</p>
+    </section>
+
+    <!-- 05 Recognition -->
+    <section id="recognition" class="block wrap" aria-labelledby="h-awards">
+      <div class="block__head">
+        <p class="kicker" style="--accent:var(--hue-ochre)">Signals over titles</p>
+        <h2 id="h-awards" class="block-title">Recognition</h2>
+      </div>
+      <div class="awards">
+        <article class="award award--first">
+          <span class="award__mark">3×</span>
+          <div><small>PwC</small><h3>Distinctive Performer</h3><p>Recognised three times, including a cash prize, for project delivery and performance.</p></div>
+        </article>
+        <article class="award">
+          <span class="award__mark"><img src="assets/nokia.webp" alt="" width="200" height="105" loading="lazy" decoding="async"></span>
+          <div><small>Nokia</small><h3>Certificate of Recognition</h3><p>From Nokia leadership, for work supporting Nokia Global Services.</p></div>
+        </article>
+        <article class="award">
+          <span class="award__mark"><img src="assets/hcltech.webp" alt="" width="128" height="128" loading="lazy" decoding="async"></span>
+          <div><small>HCLTech</small><h3>2Good Award</h3><p>Top-performer recognition for steady performance across three years.</p></div>
         </article>
       </div>
     </section>
 
-    <section id="awards" class="section awards-section">
-      <div class="section-head reveal">
-        <div><span class="section-no">05</span><h2 data-decrypt>Recognition</h2></div>
-        <span class="section-kicker">SIGNALS OVER TITLES</span>
+    <!-- 06 Toolbox -->
+    <section class="block wrap" aria-labelledby="h-tools">
+      <div class="block__head">
+        <p class="kicker" style="--accent:var(--hue-indigo)">What I like to build with</p>
+        <h2 id="h-tools" class="block-title">My toolbox</h2>
       </div>
-      <div class="awards-grid">
-        <article class="award-card featured reveal" data-tilt>
-          <span class="award-orbit">03×</span>
-          <div>
-            <small>PWC</small>
-            <h3>Distinctive Performer</h3>
-            <p>Recognized three times, including cash-prize recognition, for project delivery and performance.</p>
-          </div>
-        </article>
-        <article class="award-card reveal" data-tilt>
-          <span class="award-symbol">VP</span>
-          <div><small>NOKIA</small><h3>Certificate of Recognition</h3><p>Recognition from Nokia leadership for work supporting Nokia GS.</p></div>
-        </article>
-        <article class="award-card reveal" data-tilt>
-          <span class="award-symbol">2G</span>
-          <div><small>HCLTECH</small><h3>2Good Award</h3><p>Top-performer recognition for continuous performance across three years at HCLTech.</p></div>
-        </article>
+      <div class="toolbox">
+        <div><h3>AI</h3><div class="chips"><span class="chip is-key">LangGraph</span><span class="chip">LangChain</span><span class="chip">OpenAI</span><span class="chip">Claude</span><span class="chip">Bedrock</span><span class="chip">Vertex AI</span><span class="chip">RAG</span><span class="chip">CAG</span><span class="chip">MCP</span><span class="chip">AI evaluation</span></div></div>
+        <div><h3>Product and data</h3><div class="chips"><span class="chip is-key">Python</span><span class="chip is-key">FastAPI</span><span class="chip">React</span><span class="chip">Next.js</span><span class="chip">TypeScript</span><span class="chip">WebSockets</span><span class="chip">PostgreSQL</span><span class="chip">PgVector</span><span class="chip">MongoDB</span><span class="chip">OpenSearch</span><span class="chip">Redis</span><span class="chip">Power BI</span></div></div>
+        <div><h3>Cloud</h3><div class="chips"><span class="chip is-key">AWS</span><span class="chip">Azure</span><span class="chip">Docker</span><span class="chip">Kubernetes</span><span class="chip">CI/CD</span><span class="chip">Serverless</span><span class="chip">Event-driven</span></div></div>
+        <div style="--accent:var(--hue-teal);--soft:var(--hue-teal-soft)"><h3>Security</h3><div class="chips"><span class="chip is-key">SIEM</span><span class="chip">ELK</span><span class="chip">Threat detection</span><span class="chip">Vulnerability management</span><span class="chip">OWASP</span><span class="chip">IAM</span><span class="chip">SAST / SCA</span><span class="chip">LLM guardrails</span><span class="chip">Zero trust</span></div></div>
       </div>
     </section>
 
-
-    <section class="section serverless-section">
-      <div class="section-head reveal">
-        <div><span class="section-no">06</span><h2 data-decrypt>Architecture mindset</h2></div>
-        <span class="section-kicker">SERVERLESS · EVENT-DRIVEN · AI-NATIVE</span>
-      </div>
-      <div class="architecture-visual reveal" data-links=".arch-center" data-nodes=".arch-pod">
-        <div class="arch-line l1"></div><div class="arch-line l2"></div><div class="arch-line l3"></div>
-        <div class="arch-pod p1"><b>EVENT</b><span>queue / webhook / stream</span></div>
-        <div class="arch-pod p2"><b>COMPUTE</b><span>serverless / containers / APIs</span></div>
-        <div class="arch-pod p3"><b>INTELLIGENCE</b><span>LLM / agent / retrieval</span></div>
-        <div class="arch-pod p4"><b>DATA</b><span>Postgres / vector / object store</span></div>
-        <div class="arch-pod p5"><b>OBSERVE</b><span>logs / traces / evaluation</span></div>
-        <div class="arch-pod p6"><b>SECURE</b><span>IAM / secrets / SIEM</span></div>
-        <div class="arch-center"><span>AI</span><small>PRODUCT</small></div>
-      </div>
-      <div class="architecture-note reveal">
-        <b>My approach:</b> keep the model layer replaceable, the product layer human,
-        the data layer grounded, the infrastructure elastic and security built in from the first commit. I work comfortably across
-        AWS/Azure, APIs, CI/CD, containers and serverless/event-driven patterns.
-      </div>
-    </section>
-
-    <section class="section stack-section">
-      <div class="section-head reveal">
-        <div><span class="section-no">07</span><h2 data-decrypt>My toolbox</h2></div>
-        <span class="section-kicker">WHAT I LIKE TO BUILD WITH</span>
-      </div>
-      <div class="stack-cloud reveal">
-        <span class="hot">Python</span><span class="hot">FastAPI</span><span>React</span><span>Next.js</span>
-        <span>TypeScript</span><span class="hot">LangGraph</span><span>LangChain</span><span>OpenAI</span>
-        <span>Claude</span><span>Bedrock</span><span>Vertex AI</span><span>RAG</span><span>CAG</span>
-        <span>PostgreSQL</span><span>MongoDB</span><span>OpenSearch</span><span>PgVector</span>
-        <span class="hot">AWS</span><span>Azure</span><span>Docker</span><span>Kubernetes</span>
-        <span>CI/CD</span><span>WebSockets</span><span>Redis</span><span>ELK</span><span>Power BI</span>
-        <span>Serverless</span><span>Event-driven</span><span>MCP</span><span>AI Evaluation</span>
-        <span class="sec">SIEM</span><span class="sec">Threat Detection</span><span class="sec">Vulnerability Mgmt</span><span class="sec">OWASP</span>
-        <span class="sec">IAM</span><span class="sec">SAST / SCA</span><span class="sec">LLM Guardrails</span><span class="sec">Zero Trust</span>
-      </div>
-    </section>
-<section class="section contact-section">
-      <div class="contact-panel reveal">
-        <div>
-          <span class="eyebrow">OPEN CHANNEL</span>
-          <h2>Have an interesting<br><em>AI or security problem?</em></h2>
-        </div>
-        <div class="contact-links">
-          <a href="mailto:c9hariom@gmail.com">Email <span>↗</span></a>
-          <a href="https://www.linkedin.com/in/c9hariom/" target="_blank" rel="me noopener noreferrer">LinkedIn <span>↗</span></a>
-          <a href="https://github.com/c9hariom" target="_blank" rel="me noopener noreferrer">GitHub <span>↗</span></a>
-          <a href="https://blog.c9hariom.com/" target="_blank" rel="noreferrer">Blog <span>↗</span></a>
+    <!-- Contact -->
+    <section class="block wrap" aria-labelledby="h-contact">
+      <div class="contact">
+        <h2 id="h-contact" class="display-small">Have an interesting<span>AI or security problem?</span></h2>
+        <p>Tell me about it. I read every email.</p>
+        <a class="btn btn--primary" href="mailto:c9hariom@gmail.com"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg> c9hariom@gmail.com</a>
+        <div class="follow follow--center follow--inverse">
+          <ul class="follow__list">
+            <li><a class="follow__btn" href="https://www.linkedin.com/in/c9hariom/" target="_blank" rel="me noopener" aria-label="Hariom Singh on LinkedIn"><svg class="brand-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M4 2h16a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm3.4 3.2a1.7 1.7 0 1 0 0 3.4 1.7 1.7 0 0 0 0-3.4zM5.9 9.8v9.4h3V9.8zm4.9 0v9.4h2.9v-5c0-1.1.7-1.9 1.8-1.9 1 0 1.4.7 1.4 1.9v5h3v-5.6c0-2.5-.9-4-3.3-4-1.3 0-2.4.6-2.9 1.5V9.8z"/></svg><span>LinkedIn</span></a></li>
+            <li><a class="follow__btn" href="https://github.com/c9hariom" target="_blank" rel="me noopener" aria-label="c9hariom on GitHub"><svg class="brand-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>GitHub</span></a></li>
+            <li><a class="follow__btn" href="https://x.com/c9hariom" target="_blank" rel="me noopener" aria-label="@c9hariom on X"><svg class="brand-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/></svg><span>X</span></a></li>
+            <li><a class="follow__btn" href="https://www.instagram.com/c9hariom/" target="_blank" rel="me noopener" aria-label="@c9hariom on Instagram"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></svg><span>Instagram</span></a></li>
+            <li><a class="follow__btn" href="https://blog.c9hariom.com/" target="_blank" rel="me noopener" aria-label="C9Hariom blog"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.67 19a2 2 0 0 0 1.416-.588l6.154-6.172a6 6 0 0 0-8.49-8.49L5.586 9.914A2 2 0 0 0 5 11.328V18a1 1 0 0 0 1 1z"/><path d="M16 8 2 22"/><path d="M17.5 15H9"/></svg><span>Blog</span></a></li>
+          </ul>
         </div>
       </div>
     </section>
   </main>
 
-    <a class="floating-blog" href="https://blog.c9hariom.com/" target="_blank" rel="noreferrer" aria-label="Open C9Hariom blog">
-      <span class="floating-blog-pulse"></span>
-      <span class="floating-blog-core">
-        <span class="floating-blog-c9">C9</span>
-        <span class="floating-blog-label">BLOG</span>
-      </span>
-      <span class="floating-blog-tooltip">
-        <small>FROM THE LAB</small>
-        <b>Read C9Hariom</b>
-        <span>AI · Engineering · Research ↗</span>
-      </span>
-    </a>
+  <!-- Phones and tablets (under 1024px): Lantern TabBar, email as the raised middle action -->
+  <nav class="tabbar" aria-label="Sections">
+    <a class="tab" href="#work"><span class="tab__icon"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/><rect width="20" height="14" x="2" y="6" rx="2"/></svg></span>Work</a>
+    <a class="tab" href="#systems"><span class="tab__icon"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg></span>Systems</a>
+    <a class="tab" href="mailto:c9hariom@gmail.com"><span class="tab__fab"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg></span>Email</a>
+    <a class="tab" href="#security"><span class="tab__icon"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg></span>Security</a>
+    <a class="tab" href="#recognition"><span class="tab__icon"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"/><circle cx="12" cy="8" r="6"/></svg></span>Awards</a>
+  </nav>
 
-  <footer class="footer">
-    <span>© 2026 HARIOM SINGH</span>
-    <span>BUILT FOR THE WEB · RUNS ON GITHUB PAGES</span>
-    <a href="#top">BACK TO TOP ↑</a>
+  <footer class="foot foot--tabbar">
+    <div class="wrap">
+      <div class="foot__grid">
+        <div class="foot__about">
+          <a class="brand" href="#top"><span>c<b>9</b>hariom</span></a>
+          <p>Hariom Singh. AI and security engineer at The Economist Group AI Lab.</p>
+        </div>
+        <nav class="foot__col" aria-labelledby="f-site"><h2 id="f-site">On this page</h2><ul><li><a href="#work">Work</a></li><li><a href="#systems">Systems</a></li><li><a href="#security">Security</a></li><li><a href="#recognition">Recognition</a></li></ul></nav>
+        <nav class="foot__col" aria-labelledby="f-elsewhere"><h2 id="f-elsewhere">Elsewhere</h2><ul><li><a href="https://blog.c9hariom.com/" target="_blank" rel="noopener">Blog</a></li><li><a href="https://www.linkedin.com/in/c9hariom/" target="_blank" rel="me noopener">LinkedIn</a></li><li><a href="https://github.com/c9hariom" target="_blank" rel="me noopener">GitHub</a></li><li><a href="https://x.com/c9hariom" target="_blank" rel="me noopener">X</a></li><li><a href="https://www.instagram.com/c9hariom/" target="_blank" rel="me noopener">Instagram</a></li><li><a href="mailto:c9hariom@gmail.com">Email</a></li></ul></nav>
+      </div>
+      <div class="foot__base"><small>© 2026 Hariom Singh. Company names and marks only identify where the work was done; they do not imply endorsement.</small><a href="https://c9hariom.github.io/lantern/" target="_blank" rel="noopener">Made with Lantern</a></div>
+    </div>
   </footer>
 
   <script>
-    // Mobile navigation
+    // Theme toggle: remember the choice.
     (() => {
-      const toggle = document.querySelector('.mobile-menu-toggle');
-      const menu = document.querySelector('#mobile-nav');
-      if (!toggle || !menu) return;
+      const root = document.documentElement;
+      const btns = document.querySelectorAll('.themetoggle button');
+      const sync = () => btns.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.t === root.dataset.theme)));
+      btns.forEach(b => b.addEventListener('click', () => {
+        root.dataset.theme = b.dataset.t;
+        try { localStorage.setItem('theme', b.dataset.t); } catch (e) {}
+        sync();
+      }));
+      sync();
+      // Hairline under the top bar once the page scrolls.
+      const top = document.querySelector('.top');
+      const onScroll = () => top.classList.toggle('is-scrolled', scrollY > 4);
+      addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
 
-      const closeMenu = () => {
-        menu.classList.remove('is-open');
-        toggle.classList.remove('is-open');
-        toggle.setAttribute('aria-expanded', 'false');
-      };
-
-      toggle.addEventListener('click', () => {
-        const open = menu.classList.toggle('is-open');
-        toggle.classList.toggle('is-open', open);
-        toggle.setAttribute('aria-expanded', String(open));
-      });
-
-      menu.querySelectorAll('a').forEach(link => {
-        link.addEventListener('click', closeMenu);
-      });
-
-      document.addEventListener('click', event => {
-        if (!menu.contains(event.target) && !toggle.contains(event.target)) {
-          closeMenu();
-        }
-      });
-
-      window.addEventListener('resize', () => {
-        if (window.innerWidth > 760) closeMenu();
-      });
+      // Mark the section in view as current, in the top bar and the tab bar.
+      const links = [...document.querySelectorAll('.top__nav a, .tabbar a[href^="#"]')];
+      const sections = [...new Set(links.map(a => a.getAttribute('href')))].map(h => document.querySelector(h)).filter(Boolean);
+      const mark = id => links.forEach(a => a.getAttribute('href') === '#' + id ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'));
+      const io = new IntersectionObserver(entries => {
+        entries.forEach(e => { if (e.isIntersecting) mark(e.target.id); });
+      }, { rootMargin: '-45% 0px -50% 0px' });
+      sections.forEach(s => io.observe(s));
+      addEventListener('scroll', () => { if (scrollY < 200) mark(''); }, { passive: true });
     })();
   </script>
 
-  <script src="script.js"></script>
   <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-QWEMRJDGVD"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-QWEMRJDGVD');
-</script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-QWEMRJDGVD"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-QWEMRJDGVD');
+  </script>
 </body>
 </html>
